@@ -1,0 +1,11 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local SQLite database & runtime data
+data/*.db
+
+# Secrets & environment variables
+.env
